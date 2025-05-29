@@ -24,6 +24,24 @@ def copy_prev_run_data(SUBUNIT_DIR, PREV_RUN_DIR, RUN_DIR, A_NAME, B):
     os.system(f"pdb_rplchain -B:A docking-protein-protein/data/{A_NAME}.pdb > docking-protein-protein/data/{A_NAME}_A.pdb")
     os.system(f"pdb_reres -1 docking-protein-protein/data/{A_NAME}_A.pdb > docking-protein-protein/data/{A_NAME}_A_RN.pdb")
 
+
+def copy_run_data(SUBUNIT_DIR, RUN_DIR, A_NAME, B):
+        
+    """Copy the already docked structure to the data directory.
+    """
+    # # read the already-docked file
+
+
+    os.system(f"cp {SUBUNIT_DIR}/{A_NAME}.pdb docking-protein-protein/data/")
+    
+    os.system(f"cp {SUBUNIT_DIR}/{B}.pdb {RUN_DIR}/")
+    os.system(f"cp {SUBUNIT_DIR}/{B}.pdb docking-protein-protein/data/")
+    os.system(f"pdb_rplchain -A:B docking-protein-protein/data/{B}.pdb > docking-protein-protein/data/{B}_B.pdb")
+
+
+
+
+
 def get_old2new_residue_dict(res_nums_A, res_nums_B):    
     o2n_A = renumber_A_proteins(res_nums_A)
     o2n_B = renumber_B(res_nums_B)
@@ -126,8 +144,11 @@ class HaddockRun:
         RUN_NAME = A_NAME + '_' + B
         RUN_DIR = os.path.join('docking-protein-protein', RUN_NAME)
         os.makedirs( RUN_DIR, exist_ok=True )
-        
-        copy_prev_run_data(self.SUBUNIT_DIR, PREV_RUN_DIR, RUN_DIR, A_NAME, B)
+
+        if PREV_RUN_DIR:
+            copy_prev_run_data(self.SUBUNIT_DIR, PREV_RUN_DIR, RUN_DIR, A_NAME, B)
+        else:
+            copy_run_data(self.SUBUNIT_DIR, RUN_DIR, A_NAME, B)
 
         o2n_A = get_old2new_residue_dict(res_nums_A, res_nums_B)
 
