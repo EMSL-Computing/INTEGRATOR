@@ -3,26 +3,132 @@
 
 ## Installation
 
-`pip install -e .`
-
-## Creating Haddock input files
-
-An example notebook is given at scripts/create_haddock_inputs.ipynb
-
-Import HaddockRun
-`
-from itops.haddock.utils_run import HaddockRun
-`
-
-Specify the following parameters.
+1. Clone the repository
+```sh
+git clone https://code.emsl.pnl.gov/maup214/emsl-60699-itops.git
 ```
-DATA_DIR='docking-protein-protein/data'  # Data directory for Haddock input files.
-SUBUNIT_DIR='./SUBUNITS/'   # Location where the input protein structures are saved.
-cl_path='./cross_linking_data.csv'  # Location of the cross-links .csv file
-subunit_config_path='subunits.yaml'  # Yaml file path containing information about the input protein structures.
-                                     # see file scripts/subunits.yaml
 
+2. Install dependencies
+
+```sh
+pip install -r requirements.txt
+```
+
+3. Install the package in the editable mode. 
+```sh
+pip install -e .
+```
+
+## Features
+
+- Create input files for Haddock docking
+- Create input files for AWSEM-MD optimizations
+- Visualize outputs from molecular dynamics optimizations.
+
+## Usage
+
+### Haddock Docking
+
+Capabilities
+
+- Create input files for two structures
+- Create input files for a sequence 
+
+
+#### Creating Haddock input files
+
+An example notebook is given at scripts/create_haddock_inputs.ipynb. 
+This package prvodes 2 options for creating docking jobs.
+
+1. Dock two protein structures.
+2. Docking a protein to a protein complex.
+3. Dock a series of structures.
+
+
+Every docking job requires following to be specfied.
+```python
+DATA_DIR='docking-protein-protein/data' 
+SUBUNIT_DIR='./SUBUNITS/'   
+cl_path='./cross_linking_data.csv' 
+subunit_config_path='subunits.yaml'  
+```
+
+
+- `DATA_DIR` is the directory for Haddock input files.
+- `SUBUNIT_DIR` is the location where the input protein structures are saved.
+- `cl_path`  is the location of the cross-links .csv file. The protein names in this file should match those in the file corresponding to the `subunit_config_path`.
+- `subunit_config_path` is the path to a .yaml file that contains the number of residues corresponding to a every protein used for the docking job. See file scripts/subunits.yaml. In this file, you should add the protein name and the corresponding residue numbers for each protein being docked.
+
+```
+subunit_dict:
+  Arp8: 881
+  Act: 375
+  Arp4: 489
+  Taf14: 244
+  Ies4: 116
+```
+
+
+
+##### Dock two protein structures
+
+```python
+from itops.haddock.utils_run import HaddockRun
+
+A = ['Arp8']
+B = 'Act'
+
+run = HaddockRun(DATA_DIR, SUBUNIT_DIR, cl_path, subunit_config_path)
+run.create_docking_input(A, B, None)
+```
+
+##### Docking a protein to a protein complex
+
+```python
+# Import HaddockRun
+from itops.haddock.utils_run import HaddockRun
+
+# Specify the following parameters.
 A  = ['Arp8', 'Act']
 B =  'Arp4'
 prev_rundir = 'docking-protein-protein/Arp8_Act'
+
+run = HaddockRun(DATA_DIR, SUBUNIT_DIR, cl_path, subunit_config_path)
+run.create_docking_input(A, B, prev_rundir)
 ```
+
+
+##### Docking a sequence of proteins
+```python
+proteins = ['Arp8', 'Act','Arp4', 'Taf14', 'Ies4']
+
+for i in [0, 2, 3, 4]:
+    if i ==0:
+        A = [proteins[i]]
+        B = proteins[i+1]
+
+        run = HaddockRun(DATA_DIR, SUBUNIT_DIR, cl_path, subunit_config_path)
+        run.create_docking_input(A, B, None)
+
+    else:
+        A = proteins[:i]
+        B = proteins[i]
+
+        run = HaddockRun(DATA_DIR, SUBUNIT_DIR, cl_path, subunit_config_path)
+        prev_rundir = f"docking-protein-protein/{'_'.join(A)}"
+        run.create_docking_input(A, B, prev_rundir)
+
+    # code execution has to be puased until the current docking job finishes.
+```
+
+Note that each iteration after the first should wait until the previous iteration finishes. 
+
+
+
+## MD Optimizations
+
+
+
+
+## Disclaimer
+This material was prepared as an account of work sponsored by an agency of the United States Government. Neither the United States Government nor the United States Department of Energy, nor Battelle, nor any of their employees, nor any jurisdiction or organization that has cooperated in the development of these materials, makes any warranty, express or implied, or assumes any legal liability or responsibility for the accuracy, completeness, or usefulness or any information, apparatus, product, software, or process disclosed, or represents that its use would not infringe privately owned rights. Reference herein to any specific commercial product, process, or service by trade name, trademark, manufacturer, or otherwise does not necessarily constitute or imply its endorsement, recommendation, or favoring by the United States Government or any agency thereof, or Battelle Memorial Institute. The views and opinions of authors expressed herein do not necessarily state or reflect those of the United States Government or any agency thereof. PACIFIC NORTHWEST NATIONAL LABORATORY operated by BATTELLE for the UNITED STATES DEPARTMENT OF ENERGY under Contract DE-AC05-76RL01830
