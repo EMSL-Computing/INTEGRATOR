@@ -1,0 +1,53 @@
+# 3d protein simulation
+
+units real
+
+timestep 2
+
+dimension	3
+
+boundary s s s
+#boundary p p p
+
+# neighbor skin and pair list update delay
+# Adjust depending on terms included and parameters
+neighbor	8 bin
+neigh_modify	delay 5
+
+atom_modify sort 0 0.0
+
+special_bonds fene
+
+atom_style	awsemmd
+
+bond_style harmonic
+
+pair_style vexcluded 2 3.5 3.5
+
+read_data data.ARP8
+
+pair_coeff * * 0.0
+pair_coeff 1 1 20.0 3.5 4.5
+pair_coeff 1 4 20.0 3.5 4.5
+pair_coeff 4 4 20.0 3.5 4.5
+pair_coeff 3 3 20.0 3.5 3.5
+
+
+velocity	all create 300.0 2349852 rot yes dist gaussian
+
+include groups.dat
+
+fix		1 all nvt temp 300.0 300.0 100.0
+fix		2 alpha_carbons backbone beta_atoms oxygens fix_backbone_coeff.data ARP8.seq
+fix		3 all momentum 100 linear 1 1 1 angular
+
+thermo		1000
+dump		1 all atom 1000 dump.lammpstrj
+
+dump_modify	1 sort id
+
+restart		10000 restart
+
+reset_timestep	0
+minimize	0.0 1.0e-8 1000 100000
+run		10000

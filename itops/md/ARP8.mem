@@ -1,0 +1,55 @@
+[Target]
+ARP8
+
+[Memories]
+./Memory/Arp8.gro 265 265 37 30.0
+./Memory/Arp8.gro 320 320 22 30.0
+./Memory/Arp8.gro 351 351 10 30.0
+./Memory/Arp8.gro 362 362 3 30.0
+./Memory/Arp8.gro 376 376 18 30.0
+./Memory/Arp8.gro 396 396 9 30.0
+./Memory/Arp8.gro 407 407 29 30.0
+./Memory/Arp8.gro 437 437 56 30.0
+./Memory/Arp8.gro 496 496 20 30.0
+./Memory/Arp8.gro 517 517 31 30.0
+./Memory/Arp8.gro 559 559 16 30.0
+./Memory/Arp8.gro 578 578 8 30.0
+./Memory/Arp8.gro 593 593 28 30.0
+./Memory/Arp8.gro 629 629 15 30.0
+./Memory/Arp8.gro 645 645 21 30.0
+./Memory/Arp8.gro 667 667 16 30.0
+./Memory/Arp8.gro 698 698 64 30.0
+./Memory/Arp8.gro 763 763 14 30.0
+./Memory/Arp8.gro 825 825 5 30.0
+./Memory/Arp8.gro 838 838 44 30.0
+./Memory/Act.gro 887 6 33 30.0
+./Memory/Act.gro 933 52 11 30.0
+./Memory/Act.gro 945 64 287 30.0
+./Memory/Act.gro 1233 352 1 30.0
+./Memory/Act.gro 1235 354 21 30.0
+./Memory/Arp4.gro 1272 16 16 30.0
+./Memory/Arp4.gro 1289 33 1 30.0
+./Memory/Arp4.gro 1291 35 13 30.0
+./Memory/Arp4.gro 1310 54 5 30.0
+./Memory/Arp4.gro 1317 61 40 30.0
+./Memory/Arp4.gro 1358 102 2 30.0
+./Memory/Arp4.gro 1362 106 72 30.0
+./Memory/Arp4.gro 1435 179 34 30.0
+./Memory/Arp4.gro 1472 216 36 30.0
+./Memory/Arp4.gro 1522 266 9 30.0
+./Memory/Arp4.gro 1532 276 26 30.0
+./Memory/Arp4.gro 1560 304 2 30.0
+./Memory/Arp4.gro 1640 384 58 30.0
+./Memory/Arp4.gro 1705 449 12 30.0
+./Memory/Arp4.gro 1725 469 10 30.0
+./Memory/Arp4.gro 1736 480 1 30.0
+./Memory/Taf14.gro 1749 4 39 30.0
+./Memory/Taf14.gro 1789 44 79 30.0
+./Memory/Taf14.gro 1869 124 10 30.0
+./Memory/Taf14.gro 1880 135 1 30.0
+./Memory/Taf14.gro 1980 235 5 30.0
+./Memory/Ies4.gro 2054 65 1 30.0
+./Memory/Ies4.gro 2029 40 4 30.0
+./Memory/Ies4.gro 2040 51 7 30.0
+./Memory/Ies4.gro 2048 59 1 30.0
+./Memory/Ies4.gro 2050 61 3 30.0
