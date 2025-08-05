@@ -100,6 +100,9 @@ def write_restraints_file(res, RUN_NAME):
         for line in res:
             f.write(f"{line}\n")
 
+    print(f"The restraints file `restraints_filtered_{RUN_NAME}.tbl` has been created in the directory `docking-protein-protein/data`")
+
+
 def write_config(RUN_NAME, A_NAME, B):
 
     find_replace = {
@@ -120,6 +123,8 @@ def write_config(RUN_NAME, A_NAME, B):
                     if key in line:
                         line = line.replace(key, find_replace[key])
                 new_data.write(line)
+
+    print(f"The config file `docking-protein-protein-cltsel-test-2-{RUN_NAME}.cfg` has been created in the directory `docking-protein-protein`")
 
 
 class HaddockRun:
