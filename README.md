@@ -38,7 +38,7 @@ Capabilities
 #### Creating Haddock input files
 
 An example notebook is given at scripts/create_haddock_inputs.ipynb. 
-This package prvodes 2 options for creating docking jobs.
+This package prvodes three options for creating docking jobs.
 
 1. Dock two protein structures.
 2. Docking a protein to a protein complex.
@@ -46,18 +46,21 @@ This package prvodes 2 options for creating docking jobs.
 
 
 Every docking job requires following to be specfied.
+
 ```python
-DATA_DIR='docking-protein-protein/data' 
+DATA_DIR='docking-protein-protein' 
 SUBUNIT_DIR='./SUBUNITS/'   
 cl_path='./cross_linking_data.csv' 
 subunit_config_path='subunits.yaml'  
 ```
 
 
-- `DATA_DIR` is the directory for Haddock input files.
-- `SUBUNIT_DIR` is the location where the input protein structures are saved.
-- `cl_path`  is the location of the cross-links .csv file. The protein names in this file should match those in the file corresponding to the `subunit_config_path`.
-- `subunit_config_path` is the path to a .yaml file that contains the number of residues corresponding to a every protein used for the docking job. See file scripts/subunits.yaml. In this file, you should add the protein name and the corresponding residue numbers for each protein being docked.
+- `DATA_DIR` is the directory for Haddock input files. By default `docking-protein-protein` will be used as the `DATA_DIR` and will be automatically created.
+- `SUBUNIT_DIR` is the location where the input protein structures are saved. The user has to store the required files here.
+- `cl_path`  is the location of the cross-links .csv file. This is a required file. The protein names in this file should match those in the file corresponding to the `subunit_config_path`.
+- `subunit_config_path` is the path to a .yaml file that contains the number of residues corresponding to a every protein used for the docking job. See file scripts/subunits.yaml. This is a required file. In this file, you should add the protein name and the corresponding residue numbers for each protein being docked.
+
+The default Haddock settings are given in the `docking-protein-protein/docking-protein-protein-cltsel-test-2.cfg`. If you need to make changes, please do so by referring to the official documentation https://www.bonvinlab.org/haddock3/index.html.
 
 ```
 subunit_dict:
@@ -72,6 +75,8 @@ subunit_dict:
 
 ##### Dock two protein structures
 
+This is the option for running a new docking job. We will start with two protein structures.
+
 ```python
 from itops.haddock.utils_run import HaddockRun
 
@@ -84,12 +89,14 @@ run.create_docking_input(A, B, None)
 
 ##### Docking a protein to a protein complex
 
+This is the option  to use when you want to dock a third protein B, to an already docked protein complex A1+A2.
+
 ```python
 # Import HaddockRun
 from itops.haddock.utils_run import HaddockRun
 
 # Specify the following parameters.
-A  = ['Arp8', 'Act']
+A  = ['Arp8', 'Act'] # A1 and A2 proteins
 B =  'Arp4'
 prev_rundir = 'docking-protein-protein/Arp8_Act'
 
@@ -99,6 +106,9 @@ run.create_docking_input(A, B, prev_rundir)
 
 
 ##### Docking a sequence of proteins
+
+This option automates the input file creation for docking a sequence of proteins by combiniing the above two options.
+
 ```python
 proteins = ['Arp8', 'Act','Arp4', 'Taf14', 'Ies4']
 

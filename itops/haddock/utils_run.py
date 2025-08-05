@@ -32,7 +32,7 @@ def copy_run_data(SUBUNIT_DIR, RUN_DIR, A_NAME, B):
     # # read the already-docked file
 
 
-    os.system(f"cp {SUBUNIT_DIR}/{A_NAME}.pdb docking-protein-protein/data/")
+    os.system(f"cp {SUBUNIT_DIR}/{A_NAME}.pdb docking-protein-protein/data/{A_NAME}_A_RN.pdb")
     
     os.system(f"cp {SUBUNIT_DIR}/{B}.pdb {RUN_DIR}/")
     os.system(f"cp {SUBUNIT_DIR}/{B}.pdb docking-protein-protein/data/")
@@ -138,6 +138,8 @@ class HaddockRun:
         self.subunit_dict = conf['subunit_dict']
 
         self.dfc = pd.read_csv(cl_path)
+
+        os.makedirs('docking-protein-protein/data', exist_ok=True)
 
     def create_docking_input(self, A, B, PREV_RUN_DIR):
 
