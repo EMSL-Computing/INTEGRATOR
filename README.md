@@ -87,6 +87,12 @@ run = HaddockRun(DATA_DIR, SUBUNIT_DIR, cl_path, subunit_config_path)
 run.create_docking_input(A, B, None)
 ```
 
+Once the input files are generated, the docking job can be initiated with,
+
+```python
+python run_tests.py --folder docking-protein-protein --file docking-protein-protein-cltsel-test-2-Arp8_Act.cfg
+```
+
 ##### Docking a protein to a protein complex
 
 This is the option  to use when you want to dock a third protein B, to an already docked protein complex A1+A2.
@@ -136,6 +142,40 @@ Note that each iteration after the first should wait until the previous iteratio
 
 
 ## MD Optimizations
+
+This script `create_md_inputs.py` and the notebook `create_md_inputs.py` can be used to generate input files for molecular dynamics (MD) simulations using the ARP8 complex. It automates the creation of main input files, group files, and memory files required for the simulation workflow.
+
+### Usage
+
+Run the script `create_md_inputs.py` from the command line:
+
+```sh
+python create_md_inputs.py --pdb_path <PDB_FILE_PATH> --job_name <JOB_NAME> [--cl_data_path <CROSS_LINK_DATA_CSV>] [--subunit_dir <SUBUNIT_DIR>] [--res_dict <RES_DICT>]
+```
+
+#### Arguments
+- `--pdb_path` (required): Path to the PDB file for the complex.
+- `--job_name` (required): Name of the job/protein complex.
+- `--cl_data_path`: Path to the cross-linking data CSV file (default: `assets/cross_linking_data.csv`).
+- `--subunit_dir`: Directory containing subunit PDB files (default: `assets/SUBUNITS`).
+- `--res_dict`: Residue dictionary as a string (e.g., `"{'Arp8':881, 'Act':375, 'Arp4':489, 'Taf14':244, 'Ies4':116}"`). If not provided, values are loaded from `subunits.yaml`.
+
+### Example
+
+```sh
+python create_md_inputs.py --pdb_path ./docking-protein-protein/Arp8_Act_Arp4_Taf14_Ies4/7_seletopclusts/cluster_1_model_1.pdb --job_name ARP8
+```
+
+### Output
+- Main input file for MD simulation
+- Groups file
+- Memory file
+
+### Notes
+- If `--res_dict` is not provided, the script will attempt to load residue information from `subunits.yaml` in the current directory.
+- Make sure all required input files and directories exist before running the script.
+
+
 
 
 
