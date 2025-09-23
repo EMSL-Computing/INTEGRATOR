@@ -178,9 +178,12 @@ python create_md_inputs.py --pdb_path ./docking-protein-protein/Arp8_Act_Arp4/7_
 ```
 
 ### Output
-- Main input file for MD simulation
-- Groups file
+- Main input files for MD simulation
 - Memory file
+- Groups file -> groups_file_entries.txt
+- Cross Link entries -> cross_link_entries.txt
+
+After this step, you have to copy and paste the contents in `groups_file_entries.txt` and `cross_link_entries.txt` in the `groups.dat` file and in the main input file.
 
 ### Notes
 - If `--res_dict` is not provided, the script will attempt to load residue information from `subunits.yaml` in the current directory.
