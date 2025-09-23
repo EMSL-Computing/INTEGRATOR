@@ -1,0 +1,21 @@
+[Target]
+ARP8
+
+[Memories]
+./Memory/Arp8.gro 153 153 27 30.0
+./Memory/Arp8.gro 260 260 46 30.0
+./Memory/Arp8.gro 316 316 372 30.0
+./Memory/Arp8.gro 696 696 122 30.0
+./Memory/Arp8.gro 823 823 11 30.0
+./Memory/Arp8.gro 835 835 47 30.0
+./Memory/Act.gro 885 4 39 30.0
+./Memory/Act.gro 930 49 327 30.0
+./Memory/Arp4.gro 1271 15 36 30.0
+./Memory/Arp4.gro 1309 53 262 30.0
+./Memory/Arp4.gro 1638 382 107 30.0
+./Memory/Taf14.gro 1747 2 136 30.0
+./Memory/Taf14.gro 1919 174 42 30.0
+./Memory/Taf14.gro 1962 217 27 30.0
+./Memory/Ies4.gro 1991 2 1 30.0
+./Memory/Ies4.gro 1993 4 1 30.0
+./Memory/Ies4.gro 2021 32 44 30.0

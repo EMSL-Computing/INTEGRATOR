@@ -1,0 +1,15 @@
+[Target]
+ARP5
+
+[Memories]
+./Memory/Arp5.gro 8 8 277 30.0
+./Memory/Arp5.gro 290 290 19 30.0
+./Memory/Arp5.gro 310 310 67 30.0
+./Memory/Arp5.gro 397 397 1 30.0
+./Memory/Arp5.gro 399 399 1 30.0
+./Memory/Arp5.gro 401 401 83 30.0
+./Memory/Arp5.gro 549 549 28 30.0
+./Memory/Arp5.gro 578 578 4 30.0
+./Memory/Arp5.gro 585 585 167 30.0
+./Memory/Ies6.gro 782 27 59 30.0
+./Memory/Ies6.gro 851 96 71 30.0

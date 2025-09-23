@@ -1,0 +1,30 @@
+[Target]
+RVB12
+
+[Memories]
+./Memory/RVB12.gro 11 11 134 30.0
+./Memory/RVB12.gro 151 151 302 30.0
+./Memory/RVB12.gro 472 472 196 30.0
+./Memory/RVB12.gro 684 684 222 30.0
+./Memory/RVB12.gro 930 930 195 30.0
+./Memory/RVB12.gro 1143 1143 229 30.0
+./Memory/RVB12.gro 1391 1391 131 30.0
+./Memory/RVB12.gro 1534 1534 52 30.0
+./Memory/RVB12.gro 1597 1597 228 30.0
+./Memory/RVB12.gro 1849 1849 442 30.0
+./Memory/RVB12.gro 2310 2310 131 30.0
+./Memory/RVB12.gro 2453 2453 52 30.0
+./Memory/RVB12.gro 2522 2522 224 30.0
+./Memory/RVB12.gro 2768 2768 134 30.0
+./Memory/RVB12.gro 2908 2908 302 30.0
+./Memory/RVB12.gro 3229 3229 196 30.0
+./Memory/RVB12.gro 3441 3441 222 30.0
+./Memory/RVB12.gro 3687 3687 195 30.0
+./Memory/RVB12.gro 3900 3900 229 30.0
+./Memory/RVB12.gro 4148 4148 131 30.0
+./Memory/RVB12.gro 4291 4291 52 30.0
+./Memory/RVB12.gro 4354 4354 228 30.0
+./Memory/RVB12.gro 4606 4606 442 30.0
+./Memory/RVB12.gro 5067 5067 131 30.0
+./Memory/RVB12.gro 5210 5210 52 30.0
+./Memory/RVB12.gro 5279 5279 224 30.0

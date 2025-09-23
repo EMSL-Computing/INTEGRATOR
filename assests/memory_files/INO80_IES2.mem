@@ -1,0 +1,46 @@
+[Target]
+INO80
+
+[Memories]
+./Memory/Ino80.gro 7 7 9 30.0
+./Memory/Ino80.gro 26 26 1 30.0
+./Memory/Ino80.gro 28 28 1 30.0
+./Memory/Ino80.gro 316 316 5 30.0
+./Memory/Ino80.gro 333 333 1 30.0
+./Memory/Ino80.gro 335 335 2 30.0
+./Memory/Ino80.gro 343 343 3 30.0
+./Memory/Ino80.gro 714 714 1 30.0
+./Memory/Ino80.gro 717 717 1 30.0
+./Memory/Ino80.gro 214 214 2 30.0
+./Memory/Ino80.gro 728 728 2 30.0
+./Memory/Ino80.gro 216 216 1 30.0
+./Memory/Ino80.gro 737 737 10 30.0
+./Memory/Ino80.gro 758 758 5 30.0
+./Memory/Ino80.gro 770 770 8 30.0
+./Memory/Ino80.gro 783 783 4 30.0
+./Memory/Ino80.gro 295 295 1 30.0
+./Memory/Ino80.gro 298 298 5 30.0
+./Memory/Ino80.gro 815 815 11 30.0
+./Memory/Ino80.gro 305 305 11 30.0
+./Memory/Ino80.gro 837 837 5 30.0
+./Memory/Ino80.gro 321 321 3 30.0
+./Memory/Ino80.gro 325 325 8 30.0
+./Memory/Ino80.gro 853 853 2 30.0
+./Memory/Ino80.gro 334 334 1 30.0
+./Memory/Ino80.gro 856 856 2 30.0
+./Memory/Ino80.gro 337 337 6 30.0
+./Memory/Ino80.gro 864 864 5 30.0
+./Memory/Ino80.gro 357 357 1 30.0
+./Memory/Ino80.gro 360 360 2 30.0
+./Memory/Ino80.gro 363 363 2 30.0
+./Memory/Ino80.gro 366 366 8 30.0
+./Memory/Ino80.gro 385 385 9 30.0
+./Memory/Ino80.gro 417 417 8 30.0
+./Memory/Ino80.gro 427 427 1 30.0
+./Memory/Ino80.gro 949 949 17 30.0
+./Memory/Ino80.gro 303 303 2 30.0
+./Memory/Ies2.gro 1745 256 7 30.0
+./Memory/Ies2.gro 1753 264 2 30.0
+./Memory/Ies2.gro 1797 308 9 30.0
+./Memory/Ies2.gro 1731 242 1 30.0
+./Memory/Ies2.gro 1733 244 12 30.0

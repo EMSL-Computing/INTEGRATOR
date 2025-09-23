@@ -1,0 +1,28 @@
+[Target]
+NHP10
+
+[Memories]
+./Memory/Nhp10.gro 2 2 46 30.0
+./Memory/Nhp10.gro 62 62 13 30.0
+./Memory/Nhp10.gro 88 88 76 30.0
+./Memory/Ies3.gro 205 2 25 30.0
+./Memory/Ies3.gro 315 112 29 30.0
+./Memory/Ies3.gro 360 157 45 30.0
+./Memory/Ies1.gro 460 7 1 30.0
+./Memory/Ies1.gro 577 124 49 30.0
+./Memory/Ies1.gro 631 178 76 30.0
+./Memory/Ies1.gro 708 255 1 30.0
+./Memory/Ies1.gro 710 257 51 30.0
+./Memory/Ies1.gro 770 317 30 30.0
+./Memory/Ies1.gro 832 379 46 30.0
+./Memory/Ies1.gro 886 433 46 30.0
+./Memory/Ies1.gro 1038 585 1 30.0
+./Memory/Ies1.gro 1051 598 16 30.0
+./Memory/Ies1.gro 1068 615 3 30.0
+./Memory/Ies1.gro 1072 619 5 30.0
+./Memory/Ies1.gro 1078 625 1 30.0
+./Memory/Ies1.gro 1116 663 1 30.0
+./Memory/Ies1.gro 1119 666 8 30.0
+./Memory/Ies5.gro 1153 8 45 30.0
+./Memory/Ies5.gro 1212 67 25 30.0
+./Memory/Ies5.gro 1246 101 15 30.0

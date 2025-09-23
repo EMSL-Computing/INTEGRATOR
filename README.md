@@ -177,6 +177,7 @@ python create_md_inputs.py --pdb_path ./docking-protein-protein/Arp8_Act_Arp4_Ta
 python create_md_inputs.py --pdb_path ./docking-protein-protein/Arp8_Act_Arp4/7_seletopclusts/cluster_1_model_1.pdb --job_name ARP8 --cl_data_path ./cross_linking_data.csv --subunit_dir /home/pana982/emsl-60699-itops/scripts/SUBUNITS
 ```
 
+
 ### Output
 - Main input files for MD simulation
 - Memory file
