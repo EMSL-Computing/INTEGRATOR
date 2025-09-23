@@ -1,0 +1,2 @@
+subunits: This directory contains the constituent subunits of the INO80 complex. Rvb12 was obtained from the Protein Data Bank. Other subunits were obtained from AlphFold database.
+memory_files: These directory contains the memory files used in the MD structure optimization of ARP5, ARP8, NHP10, Ino80+Ies2 and Rvb12.
