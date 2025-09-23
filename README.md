@@ -8,13 +8,20 @@
 git clone https://code.emsl.pnl.gov/maup214/emsl-60699-itops.git
 ```
 
-2. Install dependencies
+2. Create and activate a python virtual environment
+
+```sh
+conda create -n itops python=3.11
+conda activate itops
+```
+
+3. Install dependencies
 
 ```sh
 pip install -r requirements.txt
 ```
 
-3. Install the package in the editable mode. 
+4. Install the package in the editable mode. 
 ```sh
 pip install -e .
 ```
@@ -162,8 +169,12 @@ python create_md_inputs.py --pdb_path <PDB_FILE_PATH> --job_name <JOB_NAME> [--c
 
 ### Example
 
-```sh
+<!-- ```sh
 python create_md_inputs.py --pdb_path ./docking-protein-protein/Arp8_Act_Arp4_Taf14_Ies4/7_seletopclusts/cluster_1_model_1.pdb --job_name ARP8
+``` -->
+
+``` sh
+python create_md_inputs.py --pdb_path ./docking-protein-protein/Arp8_Act_Arp4/7_seletopclusts/cluster_1_model_1.pdb --job_name ARP8 --cl_data_path ./cross_linking_data.csv --subunit_dir /home/pana982/emsl-60699-itops/scripts/SUBUNITS
 ```
 
 ### Output

@@ -24,7 +24,7 @@ def main():
         with open('subunits.yaml', 'r') as f:
             res_dict = yaml.safe_load(f)['subunit_dict']
 
-    inp_file_creator = InputFiles(args.pdb_path, args.job_name)
+    inp_file_creator = InputFiles(args.pdb_path, args.job_name, args.subunit_dir, res_dict)
     inp_file_creator.create_main_input_file()
 
     grps = Groups(cl_data_path=args.cl_data_path, res_dict=res_dict)
