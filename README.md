@@ -35,8 +35,8 @@ pip install -e .
 
 ## Features
 
-- Create input files for Haddock docking
-- Create input files for AWSEM-MD optimizations
+- Create input files of protein structures for Haddock docking
+- Create input files of protein structures for AWSEM-MD optimizations
 - Visualize outputs from molecular dynamics optimizations.
 
 ## Usage
