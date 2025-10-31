@@ -1,6 +1,6 @@
 # EMSL 60699 - iTops 
 
-
+Project Title: INTEGRATOR, INTEGRAtive TempOral and stRuctural Analysis of protein modules
 ## Installation
 
 1. Clone the repository
