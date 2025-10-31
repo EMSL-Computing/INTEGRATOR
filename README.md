@@ -1,6 +1,13 @@
 # EMSL 60699 - iTops 
 
 Project Title: INTEGRATOR, INTEGRAtive TempOral and stRuctural Analysis of protein modules
+
+## Description
+
+INTEGRATOR is a robust, multi-stage integrative modeling workflow designed to elucidate the architecture of large, flexible, and multi-subunit protein assemblies that are challenging for traditional structural methods.
+
+
+
 ## Installation
 
 1. Clone the repository
