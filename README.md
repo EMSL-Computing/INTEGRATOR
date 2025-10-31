@@ -163,7 +163,9 @@ Note that each iteration after the first should wait until the previous iteratio
 
 ## MD Optimizations
 
-This script `create_md_inputs.py` and the notebook `create_md_inputs.py` can be used to generate input files for molecular dynamics (MD) simulations using the ARP8 complex. It automates the creation of main input files, group files, and memory files required for the simulation workflow.
+This script `create_md_inputs.py` and the notebook `create_md_inputs.py` (under Scripts folder) can be used to generate input files for molecular dynamics (MD) simulations using the ARP8 complex. It automates the creation of main input files, group files, and memory files required for the simulation workflow.
+
+The memory files from known protein structures are created from PDB. The memory files for the flexible components are created from MD.
 
 ### Usage
 
