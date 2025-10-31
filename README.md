@@ -41,6 +41,7 @@ pip install -e .
 
 ## Usage
 
+We report a computational model of the three-dimensional structure of the S. cerevisiae INO80 complex using an integrative approach that combines experimental crosslinking mass spectrometry, molecular docking, and molecular dynamics simulations. 
 ### Haddock Docking
 
 Capabilities
