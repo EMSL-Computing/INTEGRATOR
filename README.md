@@ -44,7 +44,12 @@ pip install -e .
 We report a computational model of the three-dimensional structure of the S. cerevisiae INO80 complex using an integrative approach that combines experimental crosslinking mass spectrometry, molecular docking, and molecular dynamics simulations. 
 ### Haddock Docking
 
-Capabilities
+Requirement:
+
+- Protein structures downloaded from PDB or,
+- Inferred protein structures with AlphaFold2
+
+Capability
 
 - Create input files for two structures
 - Create input files for a sequence 
